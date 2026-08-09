@@ -1,0 +1,8 @@
+*.qmlc
+*.jsc
+*.qmlproject.user*
+*.user
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
